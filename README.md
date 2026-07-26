@@ -78,7 +78,7 @@ gcloud run deploy agentup --source . --region us-central1 \
 ```
 
 > **Nota sobre OCI:** el challenge sugiere Oracle Cloud (OCI). Este proyecto
-> usa GCP Cloud Run por disponibilidad de cuenta free tier del autor; el reto
+> usa GCP Cloud Run por disponibilidad de cuenta free tier; el reto
 > permite usar la herramienta que tenga más sentido para el proyecto. El
 > servicio está containerizado, por lo que el mismo `Dockerfile` puede
 > desplegarse en OCI Compute sin cambios de código.
