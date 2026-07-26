@@ -1,0 +1,31 @@
+{
+  "moneda": "USD",
+  "prueba_gratuita_dias": 14,
+  "planes": [
+    {
+      "nombre": "Starter",
+      "precio_mensual": 9,
+      "usuarios_incluidos": 3,
+      "almacenamiento_gb": 5,
+      "soporte": "Email en horario laboral (lunes a viernes, 9:00 a 18:00 GMT-5)",
+      "caracteristicas": ["Tickets ilimitados", "1 buzón de correo", "Informes básicos"]
+    },
+    {
+      "nombre": "Pro",
+      "precio_mensual": 29,
+      "usuarios_incluidos": 20,
+      "almacenamiento_gb": 50,
+      "soporte": "Email 24/7",
+      "caracteristicas": ["Todo lo de Starter", "Chat en vivo", "5 buzones de correo", "Informes avanzados", "Automatizaciones"]
+    },
+    {
+      "nombre": "Enterprise",
+      "precio_mensual": null,
+      "precio_nota": "Precio a medida según contrato",
+      "usuarios_incluidos": "ilimitados",
+      "almacenamiento_gb": 500,
+      "soporte": "Email 24/7 y gerente de cuenta dedicado",
+      "caracteristicas": ["Todo lo de Pro", "SSO/SAML", "SLA del 99,9 %", "Auditoría de accesos"]
+    }
+  ]
+}

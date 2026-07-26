@@ -1,0 +1,8 @@
+integracion,categoria,planes_disponibles,descripcion
+Slack,Mensajería,"Starter, Pro, Enterprise",Recibe notificaciones de tickets nuevos en canales de Slack
+WhatsApp Business,Mensajería,"Pro, Enterprise",Convierte mensajes de WhatsApp en tickets automáticamente
+Shopify,E-commerce,"Pro, Enterprise",Muestra datos del pedido del cliente junto a cada ticket
+Zapier,Automatización,"Starter, Pro, Enterprise",Conecta NovaDesk con más de 5000 aplicaciones
+Salesforce,CRM,Enterprise,Sincroniza contactos y casos con Salesforce
+Google Analytics,Analítica,"Pro, Enterprise",Mide el uso del centro de ayuda
+Jira,Desarrollo,"Pro, Enterprise",Escala tickets como issues de Jira
