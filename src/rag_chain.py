@@ -24,7 +24,7 @@ PROMPT = ChatPromptTemplate.from_messages(
 
 
 def get_embeddings() -> GoogleGenerativeAIEmbeddings:
-    return GoogleGenerativeAIEmbeddings(model="models/text-embedding-004")
+    return GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
 
 
 def get_llm() -> ChatGoogleGenerativeAI:
