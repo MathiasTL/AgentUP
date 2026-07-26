@@ -1,7 +1,7 @@
 from langchain_core.documents import Document
 from langchain_core.language_models.fake_chat_models import FakeListChatModel
 
-from src.rag_chain import answer_question, format_source
+from src.rag_chain import _content_to_text, answer_question, format_source
 
 
 class StubRetriever:
@@ -57,3 +57,16 @@ def test_sources_are_deduplicated():
     llm = FakeListChatModel(responses=["respuesta"])
     result = answer_question("pregunta", StubRetriever(docs), llm)
     assert result["sources"] == ["terminos_de_uso.md"]
+
+
+def test_content_to_text_passthrough_str():
+    assert _content_to_text("hola") == "hola"
+
+
+def test_content_to_text_extracts_text_blocks():
+    content = [
+        {"type": "text", "text": "parte 1 ", "extras": {"signature": "x"}},
+        {"type": "text", "text": "y parte 2"},
+        {"type": "thinking", "thinking": "ignorar"},
+    ]
+    assert _content_to_text(content) == "parte 1 y parte 2"
